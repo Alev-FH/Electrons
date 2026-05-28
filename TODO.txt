@@ -1,0 +1,17 @@
+Todo List
+
+- Eingabeprüfung: Gib 0 zurück, wenn das Array leer ist.
+
+- Gib 0 zurück für Würfel mit geraden Zahlen wie [2, 4, 6], da diese keinen "Kern" in der Mitte haben.
+
+- Wenn der Würfel = 1, gib 0 zurück.
+
+- Wenn der Würfel = 3, gib mir 2 zurück.
+
+- Wenn der Würfel = 5, gib mir 4 zurück.
+
+- Einfache Kombination: [1, 2, 3, 4, 5] -> 6
+
+- Komplexe Kombination: [6, 6, 4, 4, 1, 3] -> 2
+
+- Große Kombination: [5, 5, 5, 5, 5, 5] -> 24
